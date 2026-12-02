@@ -1,0 +1,454 @@
+[
+  {
+    "name": "Fleece Lined Stand Blouson",
+    "price": 9400,
+    "category": "Jackets & Outerwear",
+    "description": "",
+    "tag": "Bestseller",
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "active": true,
+    "colors": [
+      {
+        "name": "31 BEIGE",
+        "images": [
+          "/uploads/4fb43e59-49e1-4616-81ef-6cac420932cb.avif",
+          "/uploads/ffd4a9b4-c906-4b40-9607-aca4a81f7c0f.avif",
+          "/uploads/c3dd3569-ce18-4049-9902-83433b4902d4.avif",
+          "/uploads/f0b71cab-5192-4876-b0d6-cd2a41974e4a.avif",
+          "/uploads/70ffeb65-e8e2-4b96-8c26-2281263f23a4.avif"
+        ]
+      },
+      {
+        "name": "69 NAVY",
+        "images": [
+          "/uploads/c4cd17f7-ddf1-403e-80ae-c3cae389e6f7.avif",
+          "/uploads/ccad3b57-6483-478c-8349-dd4f2060a0d9.avif",
+          "/uploads/ae2d761c-06e6-4794-96c7-30a84c7570a1.avif"
+        ]
+      },
+      {
+        "name": "55 GREEN",
+        "images": [
+          "/uploads/c27bc04d-25bc-46e1-ab3d-b16c52675fe4.avif",
+          "/uploads/e77923a8-0e6c-4a06-a97c-4fc322b34e80.avif",
+          "/uploads/f64ded0d-6446-4205-9dc3-cd03f9a89273.avif",
+          "/uploads/3005d130-cb1d-4652-8bc4-3de290a25721.avif",
+          "/uploads/ea81b9e1-e406-402c-a3a7-8607ed22d050.avif"
+        ]
+      }
+    ],
+    "id": "7a3a518d",
+    "createdAt": "2026-11-24T17:35:39.182Z",
+    "cover": "/uploads/4fb43e59-49e1-4616-81ef-6cac420932cb.avif",
+    "gender": "None"
+  },
+  {
+    "name": "Fluffy Yarn Fleece Full-Zip Jacket",
+    "price": 6990,
+    "category": "Jackets & Outerwear",
+    "description": "",
+    "colors": [
+      {
+        "name": "30 NATURAL",
+        "images": [
+          "/uploads/cb996ad1-6e3c-4d51-8b87-335164f2898e.avif"
+        ]
+      },
+      {
+        "name": "09 BLACK",
+        "images": [
+          "/uploads/dd753b5a-3a6d-4a70-a9e9-bb2390aa50cc.avif"
+        ]
+      }
+    ],
+    "tag": "Bestseller",
+    "active": true,
+    "id": "326bc66a",
+    "createdAt": "2026-11-24T17:14:41.750Z",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "gender": "Women"
+  },
+  {
+    "id": "1",
+    "name": "Essential Tee",
+    "category": "T-Shirts & Tops",
+    "type": "tee",
+    "price": 1990,
+    "colors": [
+      {
+        "name": "01 OFF WHITE",
+        "images": []
+      },
+      {
+        "name": "09 BLACK",
+        "images": []
+      },
+      {
+        "name": "56 OLIVE",
+        "images": []
+      }
+    ],
+    "description": "Heavyweight organic cotton jersey with a relaxed, boxy fit.",
+    "tag": "Bestseller",
+    "active": true,
+    "createdAt": "2026-09-30T00:00:00.000Z",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gender": "Men"
+  },
+  {
+    "id": "2",
+    "name": "Everyday Hoodie",
+    "category": "Hoodies & Sweatshirts",
+    "type": "hoodie",
+    "price": 4990,
+    "colors": [
+      {
+        "name": "03 GRAY",
+        "images": []
+      },
+      {
+        "name": "69 NAVY",
+        "images": []
+      },
+      {
+        "name": "09 BLACK",
+        "images": []
+      }
+    ],
+    "description": "440gsm brushed fleece. Garment-dyed for a soft, lived-in feel.",
+    "tag": "New",
+    "active": true,
+    "createdAt": "2026-09-29T00:00:00.000Z",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gender": "Men"
+  },
+  {
+    "id": "3",
+    "name": "Linen Shirt",
+    "category": "Shirts",
+    "type": "shirt",
+    "price": 3990,
+    "colors": [
+      {
+        "name": "56 OLIVE",
+        "images": []
+      },
+      {
+        "name": "01 OFF WHITE",
+        "images": []
+      },
+      {
+        "name": "12 PINK",
+        "images": []
+      }
+    ],
+    "description": "Breathable European linen with mother-of-pearl buttons.",
+    "tag": "",
+    "active": true,
+    "createdAt": "2026-09-28T00:00:00.000Z",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gender": "Women"
+  },
+  {
+    "id": "4",
+    "name": "Wide Leg Trouser",
+    "category": "Pants & Trousers",
+    "type": "pants",
+    "price": 4490,
+    "colors": [
+      {
+        "name": "09 BLACK",
+        "images": []
+      },
+      {
+        "name": "30 NATURAL",
+        "images": []
+      },
+      {
+        "name": "69 NAVY",
+        "images": []
+      }
+    ],
+    "description": "High-rise, fluid drape and a clean front with no pleats.",
+    "tag": "New",
+    "active": true,
+    "createdAt": "2026-09-27T00:00:00.000Z",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gender": "Women"
+  },
+  {
+    "id": "5",
+    "name": "Straight Denim",
+    "category": "Jeans",
+    "type": "pants",
+    "price": 5490,
+    "colors": [
+      {
+        "name": "64 BLUE",
+        "images": []
+      },
+      {
+        "name": "09 BLACK",
+        "images": []
+      }
+    ],
+    "description": "Japanese selvedge denim. Cut straight, built to fade.",
+    "tag": "",
+    "active": true,
+    "createdAt": "2026-09-26T00:00:00.000Z",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gender": "Men"
+  },
+  {
+    "id": "6",
+    "name": "Cropped Cardigan",
+    "category": "Sweaters & Cardigans",
+    "type": "cardigan",
+    "price": 4990,
+    "colors": [
+      {
+        "name": "01 OFF WHITE",
+        "images": []
+      },
+      {
+        "name": "15 RED",
+        "images": []
+      },
+      {
+        "name": "56 OLIVE",
+        "images": []
+      }
+    ],
+    "description": "Merino wool blend knit with a cropped, easy silhouette.",
+    "tag": "Bestseller",
+    "active": true,
+    "createdAt": "2026-09-25T00:00:00.000Z",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gender": "Women"
+  },
+  {
+    "id": "7",
+    "name": "Overshirt Jacket",
+    "category": "Jackets & Outerwear",
+    "type": "jacket",
+    "price": 6990,
+    "colors": [
+      {
+        "name": "56 OLIVE",
+        "images": []
+      },
+      {
+        "name": "30 NATURAL",
+        "images": []
+      },
+      {
+        "name": "69 NAVY",
+        "images": []
+      }
+    ],
+    "description": "Waxed cotton twill with chest pockets and a boxy cut.",
+    "tag": "",
+    "active": true,
+    "createdAt": "2026-09-24T00:00:00.000Z",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gender": "Men"
+  },
+  {
+    "id": "8",
+    "name": "Ribbed Tank",
+    "category": "T-Shirts & Tops",
+    "type": "tank",
+    "price": 1290,
+    "colors": [
+      {
+        "name": "09 BLACK",
+        "images": []
+      },
+      {
+        "name": "01 OFF WHITE",
+        "images": []
+      },
+      {
+        "name": "15 RED",
+        "images": []
+      },
+      {
+        "name": "12 PINK",
+        "images": []
+      }
+    ],
+    "description": "Stretch rib cotton. Fits close, layers well.",
+    "tag": "",
+    "active": true,
+    "createdAt": "2026-09-23T00:00:00.000Z",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gender": "Women"
+  },
+  {
+    "id": "9",
+    "name": "Midi Slip Skirt",
+    "category": "Skirts & Dresses",
+    "type": "skirt",
+    "price": 3990,
+    "colors": [
+      {
+        "name": "12 PINK",
+        "images": []
+      },
+      {
+        "name": "09 BLACK",
+        "images": []
+      },
+      {
+        "name": "56 OLIVE",
+        "images": []
+      }
+    ],
+    "description": "Bias-cut satin with a soft sheen and elastic-free waist.",
+    "tag": "New",
+    "active": true,
+    "createdAt": "2026-09-22T00:00:00.000Z",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gender": "Women"
+  },
+  {
+    "id": "10",
+    "name": "Canvas Tote",
+    "category": "Accessories",
+    "type": "tote",
+    "price": 1490,
+    "colors": [
+      {
+        "name": "30 NATURAL",
+        "images": []
+      },
+      {
+        "name": "09 BLACK",
+        "images": []
+      }
+    ],
+    "description": "Thick organic canvas with an internal zip pocket.",
+    "tag": "",
+    "active": true,
+    "createdAt": "2026-09-21T00:00:00.000Z",
+    "sizes": [],
+    "gender": "None"
+  },
+  {
+    "id": "11",
+    "name": "Wool Beanie",
+    "category": "Accessories",
+    "type": "beanie",
+    "price": 1290,
+    "colors": [
+      {
+        "name": "03 GRAY",
+        "images": []
+      },
+      {
+        "name": "69 NAVY",
+        "images": []
+      },
+      {
+        "name": "15 RED",
+        "images": []
+      }
+    ],
+    "description": "Ribbed lambswool in a slouchy fit. Naturally warm.",
+    "tag": "",
+    "active": true,
+    "createdAt": "2026-09-20T00:00:00.000Z",
+    "sizes": [],
+    "gender": "None"
+  },
+  {
+    "id": "12",
+    "name": "Quilted Vest",
+    "category": "Jackets & Outerwear",
+    "type": "vest",
+    "price": 5990,
+    "colors": [
+      {
+        "name": "09 BLACK",
+        "images": []
+      },
+      {
+        "name": "56 OLIVE",
+        "images": []
+      }
+    ],
+    "description": "Recycled fill, water-resistant shell, lightweight warmth.",
+    "tag": "",
+    "active": true,
+    "createdAt": "2026-09-19T00:00:00.000Z",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gender": "Men"
+  }
+]
