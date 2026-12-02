@@ -1,0 +1,6 @@
+node_modules
+.next
+.env*.local
+# runtime data (products + uploaded images)
+data
+legacy
